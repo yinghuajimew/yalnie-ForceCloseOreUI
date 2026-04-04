@@ -198,7 +198,7 @@ std::string getConfigDir() {
     return fallback;
   return primary;
 #else
-  std::string primary = "/sdcard/games";
+  std::string primary = "/data/data/com.mojang.minecraftpe/files";
   if (!primary.empty()) {
     primary += "/ForceCloseOreUI/";
     if (testDirWritable(primary))
